@@ -313,7 +313,7 @@ jobs:
             echo "El tag $GITHUB_REF_NAME no coincide con APP_VERSION $version"
             exit 1
           fi
-      - uses: actions/download-artifact@v7
+      - uses: actions/download-artifact@v8
         with:
           path: release
           merge-multiple: true
